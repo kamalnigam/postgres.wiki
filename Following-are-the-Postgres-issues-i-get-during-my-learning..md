@@ -7,4 +7,7 @@
 * Enter \password postgres
 * Choose and confirm your password
 * Revert pg_hba.conf to the original state
-
+## These are some important commands when I was learning isolation level in Postgres.
+SHOW server_version; 
+SHOW transaction_isolation;
+SHOW default_transaction_isolation;
