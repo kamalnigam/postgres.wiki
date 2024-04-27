@@ -1,5 +1,3 @@
-Following are the Postgres issues i get during my learning. 
-
 ## Problem: Password authentication failed at CMD (Windows).
 
 ## Solution:- 
